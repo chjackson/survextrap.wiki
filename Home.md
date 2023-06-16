@@ -1,3 +1,1 @@
-Welcome to the survextrap wiki!
-
-Can this format $\beta^2_j$ maths? 
+There is no survextrap wiki - this is just a test
